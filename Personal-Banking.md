@@ -5,7 +5,7 @@ The Personal Banking module is recommended for individuals who need a better way
 
 
 Use the following outline to proceed:
-> **Note:** For businesses, go to this page.
+> **Note:** For businesses, go to this [page](https://github.com/kezeh32/testRepo/wiki/Business).
 
 1. On the [Remita homepage](remita.net), click on **Signup**.
 2. Select **Personal** >> **Get Started**.
