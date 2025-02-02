@@ -9,6 +9,11 @@ Remita is a comprehensive digital payment and financial management platform desi
 
 ### How to use this repo
 This repository contains the essential user guides to navigate and ensure seamless platform usage.
-The links on the left should guide you to the relevant topic you're looking for.
+The links on the left should be able to guide you to the relevant topic you are looking for.
 Each guide comes with picture illustrations for an easy grasp of the topic.
+
+Remita comes with three distinct user roles:
+* [Personal](o2ooo)
+* Business
+* Developer
 
