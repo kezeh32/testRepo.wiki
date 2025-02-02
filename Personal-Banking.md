@@ -15,3 +15,10 @@ The Personal Banking module helps individuals manage bill payments, track transa
 > Ensure that the email address and phone number you provide are active. You will need to enter a One-Time Password (OTP) for verification.
 4. After you verify your OTP, proceed to the login page.
 5. Log in to your account to access various personal banking functions!
+
+###Transfer Money
+![image](https://github.com/user-attachments/assets/3023ae56-1e4c-473e-afb6-bcf5a694441d)
+
+If you need to transfer funds to another party, do the following:
+1. locate the icon above and click on it.
+2.
