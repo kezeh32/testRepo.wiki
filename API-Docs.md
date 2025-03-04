@@ -23,17 +23,21 @@ To integrate any of our services, you must create your corporate profile by visi
 To retrieve your test credentials, please follow the steps below:
 
 1. Login to your Remita profile.
-2. On your dashboard overview page, click ****‘Setup Collections.’
-3. Select ****‘Yes’ on the pop-up question ****‘Will you be implementing an integration with Remita for your collections?’ and click on ****‘Proceed.’
-4. Your profile status will be in TEST MODE, and you can see your test ****Public Key and ****Secret Key under the Credentials field.
+2. On your dashboard overview page, click ***‘Setup Collections.’***
+3. Select ***Yes*** on the pop-up question _'Will you be implementing an integration with Remita for your collections?’_ and click on ***‘Proceed.’***
+4. Your profile status will be in TEST MODE, and you can see your test ***Public Key*** and ***Secret Key*** under the Credentials field.
 
 If the service you integrate uses API Keys, you can work with test credentials in the detailed API Documentation.
 
 After a successful User Acceptance Test, you must request to go live by following the steps below.
 
 1. Login to your [Remita profile](https://remita.net/)
-2. On the overview page on your dashboard, click on ****‘Setup Collections’
-3. Select ****‘Yes’ on the pop-up question ‘Will you be implementing an integration with Remita for your collections?’ and click on ****‘Proceed’
-4. Your profile status will be in TEST MODE, and you can see your test ****Public Key and ****Secret Key under the Credentials field.
+2. On the overview page on your dashboard, click on ***‘Setup Collections.’***
+3. Select ***Yes*** on the pop-up question _‘Will you be implementing an integration with Remita for your collections?’_ and click on ***‘Proceed’***
+4. Your profile status will be in TEST MODE, and you can see your test ***Public Key*** and ***Secret Key*** under the Credentials field.
 5. Login to your Remita profile
-6. On your dashboard overview page, click ****‘Setup Collections.’
+6. On your dashboard overview page, click ***‘Setup Collections.’***
+
+
+### Invoice Generation
+Generate a single payment invoice number and process payment into more than one bank account. The Remita Split Payments API lets you securely specify other accounts for funds collection through your bank. More info can be found in the ***API reference guide.***
